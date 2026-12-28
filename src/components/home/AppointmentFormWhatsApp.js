@@ -407,15 +407,15 @@ export default function AppointmentFormWhatsApp({ treatment, onTreatmentChange }
                                             >
                                                 {message}
                                             </div>
-                                            <button
-                                                type="button"
+                                            <a
+                                                href={`https://whatsapp.com/send?phone=917701893629&text=${encodeURIComponent(message)}`}
                                                 data-testid="appointment-submit-whatsapp-button"
-                                                onClick={sendWhatsApp}
+                                                target="_blank" rel="noopener noreferrer"
                                                 className="mt-4 flex w-full items-center justify-center gap-2.5 rounded-2xl bg-[#1FA855] py-4 text-sm font-bold tracking-wide text-white transition-all duration-300 hover:brightness-110 hover:shadow-[0_16px_40px_-12px_rgba(31,168,85,0.6)]"
                                             >
                                                 <WhatsAppIcon className="h-4.5 w-4.5 h-[18px] w-[18px]" />
                                                 Send Request via WhatsApp
-                                            </button>
+                                            </a>
                                             <p className="mt-2.5 text-center text-[11px] text-slate-500">
                                                 Opens WhatsApp with this exact message, addressed to {SITE.phone}.
                                             </p>
