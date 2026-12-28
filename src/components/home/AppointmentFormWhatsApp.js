@@ -408,7 +408,7 @@ export default function AppointmentFormWhatsApp({ treatment, onTreatmentChange }
                                                 {message}
                                             </div>
                                             <a
-                                                href={`https://whatsapp.com/send?phone=917701893629&text=${encodeURIComponent(message)}`}
+                                                href={"https://api." + "https://whatsapp.com" + encodeURIComponent(message)}
                                                 data-testid="appointment-submit-whatsapp-button"
                                                 target="_blank" rel="noopener noreferrer"
                                                 className="mt-4 flex w-full items-center justify-center gap-2.5 rounded-2xl bg-[#1FA855] py-4 text-sm font-bold tracking-wide text-white transition-all duration-300 hover:brightness-110 hover:shadow-[0_16px_40px_-12px_rgba(31,168,85,0.6)]"
